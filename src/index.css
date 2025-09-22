@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body {
+  @apply bg-gray-100; /* Tailwind */
+}
+
+html, body {
+  overflow-y: scroll;       /* cho phép cuộn dọc */
+  scrollbar-width: none;    /* Firefox */
+}
+
+html::-webkit-scrollbar, 
+body::-webkit-scrollbar {
+  display: none;            /* Chrome, Edge, Safari */
+}
